@@ -1,0 +1,83 @@
+/* Reset & Base */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: rgba(49, 200, 178, 0.43);
+  color: #000000;
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  font-size: 3rem;
+  margin-top: 30px;
+  color: black;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 7px;
+  font-weight: 774;
+  color: black;
+}
+
+/* Table Container */
+table {
+  margin: 0 auto 60px auto;
+  border-collapse: separate;
+  border-spacing: 0 6px;
+  width: 75%;
+
+}
+
+/* Table Header */
+th {
+font-family:monospace, -apple-system, BlinkMacSystemFont, Georgia, ;
+  font-size: 22px;
+  background: #afe7e3;
+  color: #000000ff;
+  padding: 21px;
+  border-radius: 8px;
+ box-shadow: 0 2px 38px rgba(134, 167, 47, 0.48);
+}
+
+/* Rows */
+tr {
+  background: #e4e5c5;
+  border-radius: 22px;
+  box-shadow: 0 11px 12px rgba(0,0,0,0.05);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+    font-weight: 834;
+}
+
+tr:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 11px 20px rgba(0,0,0,0.12);
+}
+
+/* Table Cells */
+td {
+  padding: 1px;
+  vertical-align: center;
+  font-size: 1.2rem;
+  color: #0046ffff;
+    box-shadow: 0 2px 38px rgba(134, 167, 47, 0.48);
+}
+
+/* Posters & Titles */
+td img {
+  border-radius: 5px;
+  width: 63px;
+  height: auto;
+  margin-bottom: -10px;
+  box-shadow: 0 2px 6px rgb(236, 2, 249);
+}
+
+td span {
+  display: block;
+  font-weight: 834;
+  font-size: 0.94rem;
+  margin-top: 7px;
+  color: #0046ffff;
+}
